@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stxh-setup-amd"
+version = "1.0.0"
+description = "Automated setup for AMD Strix Halo APU: ROCm, MIGraphX, custom ORT, and AI model deployment."
+readme = {file = "README.md", content-type = "text/markdown"}
+license = {text = "Apache-2.0"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Sudheer Ibrahim Daniel Devu", email = "sudheerdevu4work@gmail.com"},
+]
+keywords = [
+    "amd", "strix-halo", "apu", "rocm", "migraphx",
+    "onnxruntime", "setup", "gpu", "rdna3", "gfx1151",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: System :: Installation/Setup",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/SID-Devu/stxh-setup-amd"
+Repository = "https://github.com/SID-Devu/stxh-setup-amd"
+Issues = "https://github.com/SID-Devu/stxh-setup-amd/issues"
+
+[project.scripts]
+stxh-setup = "stxh_setup.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["stxh_setup*"]
